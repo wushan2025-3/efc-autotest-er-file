@@ -7,5 +7,5 @@
     "directory": "/src/assets",
     "notFoundStrategy": "singlePageApplication"
 },
-"edgeFunctionFirst": ["/er/*"]
+"edgeFunctionFirst": ["/api/v?/users"]
 }
